@@ -51,7 +51,11 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: ReactNode }>) {
   return (
-    <html lang="id" className={`${display.variable} ${sans.variable}`}>
+    <html
+      lang="id"
+      data-scroll-behavior="smooth"
+      className={`${display.variable} ${sans.variable}`}
+    >
       <body>{children}</body>
     </html>
   );
